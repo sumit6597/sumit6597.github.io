@@ -1,0 +1,83 @@
+@font-face{font-family:Gotham;src:url(../fonts/gotham/Gotham-Bold.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:Whitney;src:url(../fonts/whitney/whitney-book.woff2);font-display:swap}
+*{box-sizing:border-box}
+body{
+  --mint:#61efcf;
+  --line:#25323e;
+  --text:#b7c5d4;
+  margin:auto;
+  width:min(85%,1140px);
+  background:#080f19;
+  color:#f4f8fc;
+  font:19px/1.55 Whitney,Arial,sans-serif;
+}
+h1,h2,h3,.logo{font-family:Gotham,Arial,sans-serif;font-weight:700;letter-spacing:-.045em;line-height:1.15;margin:0}
+a,button{color:inherit;text-decoration:none}
+a:hover,button:hover,span,.role,footer a{color:var(--mint)}
+:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+header,nav,.links,footer,.contact,.primary{display:flex;align-items:center}
+header{height:96px;font-size:17px}
+.logo{font-size:32px;letter-spacing:-.08em}
+nav{margin-left:auto;gap:clamp(20px,3vw,48px)}
+.contact,.primary{gap:12px;border-radius:8px;font:bold 15px Arial,sans-serif}
+.contact{margin-left:4vw;padding:10px 18px;border:1px solid #489d95;color:var(--mint)}
+.contact:hover{background:#123435}
+.primary,.primary:hover{background:var(--mint);color:#071720;padding:15px 23px;margin-right:12px}
+.primary:hover{background:#99ffe5}
+.primary span,.contact span{color:inherit;font:21px/1 Arial}
+#about-section{position:relative;display:grid;align-items:center;min-height:clamp(510px,43vw,620px);padding:50px 0 76px}
+canvas{position:absolute;right:-5%;width:56%;z-index:-1;background:radial-gradient(closest-side,#12364b88,transparent)}
+h1{font-size:clamp(48px,6.3vw,86px);letter-spacing:-.07em}
+.role{font-size:clamp(24px,2.35vw,34px);margin:8px 0 18px}
+p{color:var(--text);margin:12px 0 0}
+.bio{width:min(47%,490px);font-size:clamp(19px,1.55vw,22px)}
+.links{margin-top:34px;gap:23px;color:#cedae5}
+.links svg{display:block;width:24px;fill:currentColor}
+section:not(:first-child),footer{border-top:1px solid var(--line);padding:56px 0 68px}
+h2{font-size:clamp(30px,3vw,40px);margin-bottom:32px}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.projects article{padding:28px;background:#0e1927;border:1px solid var(--line);border-radius:14px}
+.projects svg{width:34px;fill:none;stroke:var(--mint);stroke-width:2.1;stroke-linejoin:round;stroke-linecap:round;margin-bottom:16px}
+.projects article:nth-child(2) svg{stroke:#93b7ff}
+.projects article:last-child svg{stroke:#bdabff}
+h3{font-size:22px;letter-spacing:-.035em}
+#experience-section article{display:grid;grid-template-columns:1fr auto;gap:4px 20px;margin-bottom:32px}
+small{color:var(--mint)}
+#research a{display:flex;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);padding:16px 0;font-size:21px}
+#research a:last-child{border:none;color:var(--mint)}
+footer{gap:28px;flex-wrap:wrap}
+footer h2{margin:0}
+button{margin-left:auto;font:inherit;border:none;background:none;cursor:pointer;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:900px){
+  body{width:89%}
+  .projects{grid-template-columns:1fr}
+  .projects svg{float:left;margin:-4px 16px 0 0}
+  .projects p{margin-top:20px}
+}
+@media(max-width:720px){
+  header{height:auto;flex-wrap:wrap;padding:22px 0}
+  .contact{margin-left:auto}
+  nav{order:1;width:100%;justify-content:space-between;margin-top:20px}
+  #about-section{padding:40px 0 0;min-height:auto}
+  h1{font-size:10.9vw}
+  .bio{width:auto}
+  .links{gap:18px}
+  .primary{padding:13px 15px;margin-right:0}
+  canvas{position:relative;right:auto;width:min(100%,400px);margin:auto}
+  section:not(:first-child),footer{padding:38px 0}
+  #experience-section article{display:block}
+  footer{display:grid;gap:14px}
+  button{margin:0;padding:0;text-align:left}
+}
+@media print{
+  body{--text:black;--mint:black;--line:#aaa;width:auto;background:white;color:black;font:10pt/1.25 Arial}
+  header,canvas,.links,svg,button,span{display:none}
+  #about-section,section:not(:first-child),footer{display:block;min-height:0;padding:7pt 0}
+  h1{font-size:22pt}
+  h2,.role{font-size:14pt;margin:3pt 0}
+  h3{font-size:11pt}
+  .bio,#research a{width:auto;font-size:10pt;padding:2pt 0;border:none}
+  .projects{display:block}
+  .projects article{padding:3pt 0;background:none;border:none}
+  p,.projects p,#experience-section article{margin:3pt 0}
+}
