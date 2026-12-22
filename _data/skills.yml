@@ -1,27 +1,22 @@
 development:
   - item: Python
-  #- item: C/C++
-  #- item: Java
-  - item: Tensorflow
-  - item: Pytorch
+  - item: TypeScript
+  - item: SQL
+  - item: FastAPI
+  - item: React
+  - item: PyTorch
+  - item: TensorFlow
   - item: NLTK
-  
-  
 
 tools:
-  - item: Git + Github
-  - item: Terminal
-  - item: Vscode
-  #- item: Docker
-  - item: Latex
-  - item: GCP/ Google Colab
+  - item: Git and GitHub
+  - item: FAISS
+  - item: OR-Tools
+  - item: Databricks
+  - item: PySpark
 
 knowledge:
-  - item: NLP 
-  - item: Data Science
-  - item: Deep Learning
-  - item: SOTA Models
-  
-
- 
-  
+  - item: Natural language processing
+  - item: Semantic search
+  - item: Ranking systems
+  - item: Voice agents

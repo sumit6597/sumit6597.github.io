@@ -71,8 +71,13 @@
 - position: Lead Machine Learning Engineer
   company: Rock Analytics
   url: 
-  description: Spearheaded the development and deployment of a state-of-the-art AI platform tailored for portfolio managers, ESG investors, operational managers, and market risk managers, integrating advanced AI models such as LLM to elevate decision-making and streamline business operations. Demonstrated expertise in utilizing Databricks clusters to extract data from S3, leveraging PySpark for extensive big data transformation and manipulation, and deploying LLM for enhanced feature extraction. Employed web crawlers to collect ESG data, seamlessly integrating with S3 for efficient data handling and processing. Achieved a 62 percentage optimization of the SEC EDGAR web crawler and indexer, enhancing efficiency for processing 576,479 files. Implemented retriever and indexing mechanisms for semantic search (Solr Lucene), specifically for S3 objects containing both images and texts, contributing to improved data retrieval capabilities.
-
+  description: I built data pipelines for portfolio managers and ESG investors. I used language models to extract information from financial filings and built semantic search across documents stored in Amazon S3.
   sprite: university
-  date: October 2023 - Present
+  date: October 2023 - January 2024
 
+- position: AI/ML Engineer
+  company: NEC X
+  url: https://nec-x.com/
+  description: I build and deploy AI products with startup teams at NEC X’s venture studio. For CosmosAI, I developed scheduling and routing for voice agents. For Talent Labs AI, I built a pipeline that extracts skills from résumés, ranks candidates and uses recruiter feedback to improve matches.
+  sprite: university
+  date: February 2024 - Present

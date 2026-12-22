@@ -1,23 +1,19 @@
-
-
-
 - row: row1
   services:
-    - heading: Academics
+    - heading: Voice Agents
       sprite: webdev
-      text: <ul><h5>4th semester</h5> <li> Data Driven Design <li> DBMS (CMPSC 431W) </ul>
+      text: At CosmosAI, I built a system that checks when and how often an agent can call. It uses the results of past calls to choose an outreach strategy.
 
-    - heading: NLP and Data Science
+    - heading: Search and Ranking
       sprite: ui
-      text: I am generally interested in deep learning. I am particularly excited about text summarization and text generation in NLP. My work has been applied to learning dynamical systems in sustainability, social media analysis, low resource language and making robust learning models.
+      text: At Talent Labs AI, I built a tool that shows recruiters how each candidate matches a role. I used recruiter feedback to give more weight to relevant experience.
+
 - row: row2
   services:
-    - heading: Extracurricular 
+    - heading: Personal Projects
       sprite: xd
-      text:  Paper presented at 34th NeurIPS 2020, ACM- 8th CODS & 26th COMAD 2021, CMU IdeaS conferences, and 17th ICON 2020.<ul><li>Black Lives Matter Twitter dataset:<br><a href="https://doi.org/10.5281/zenodo.4000539"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4000539.svg" alt="DOI"></a></ul>
+      text: My VC Negotiation Agent reads pitch decks and asks founders for supporting evidence. As founders share documents, it updates its assessment and flags claims that still need verification.
 
-
-    - heading: Awards & Achievement
+    - heading: Research and Awards
       sprite: wit
-      text: <ul type="circle"><li>Selected for the ”InSc Young Researcher Award”<li>Received NeurIPS 2020 grant support for MLPH workshop
-           
+      text: My research covers language models, misinformation and AI negotiation. I received the InSc Young Researcher Award and a NeurIPS workshop grant for Machine Learning for Health.
